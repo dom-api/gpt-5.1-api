@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- SEO & Metadata Optimization -->
+    <title>GPT-5.1 API 中文版 | AI大模型API中转站 | 免费ChatGPT/Claude/Deepseek API | 国内直连</title>
+    <meta name="description" content="一站式AI大模型API中转服务，提供GPT-5.1 API、ChatGPT API、Claude 3.5 API、Deepseek API等领先AI接口。国内直连，稳定高速，低成本获取API Key。支持GPT-4o/o1、Claude Opus/Sonnet/Haiku、Deepseek Coder等全系列模型。注册即享免费额度，立即开启AI开发！">
+    <meta name="keywords" content="GPT-5.1 API, ChatGPT API, Claude 3.5 API, Deepseek API, AI大模型API中转, 国内AI接口, 免费API, OpenAI API Key, Claude API Key, Deepseek API Key, GPT-4o API, GPT-4 API, GPT-3.5 API, Claude Opus API, Claude Sonnet API, Deepseek Coder API, API中转站, LLM API, 大模型API代理, 稳定API, 快速API, 低成本API, 国内直连API, AI接口服务, API额度, 获取API Key">
+    
+    <meta property="og:title" content="GPT-5.1 API | AI大模型API中转站 | 免费ChatGPT/Claude/Deepseek API | 国内直连">
+    <meta property="og:description" content="获取GPT-5.1、ChatGPT、Claude 3.5、Deepseek等顶级AI大模型API。国内直连，高速稳定，低至官方2折。注册即送免费额度，立即体验！">
+    <meta property="og:url" content="https://jenyia.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://jenyia.com/og-image.jpg"> <!-- 建议添加一张吸引人的OG图片 -->
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GPT-5.1 API | AI大模型API中转站 | 免费ChatGPT/Claude/Deepseek API | 国内直连">
+    <meta name="twitter:description" content="获取GPT-5.1、ChatGPT、Claude 3.5、Deepseek等顶级AI大模型API。国内直连，高速稳定，低至官方2折。注册即送免费额度，立即体验！">
+    <meta name="twitter:image" content="https://jenyia.com/twitter-image.jpg"> <!-- 建议添加一张吸引人的Twitter图片 -->
+
+    <meta charSet="utf-8" />
+    <meta http-equiv='content-language' content='zh-CN'>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/openai.png" type="image/x-icon">
+    <meta name="msvalidate.01" content="36CC1147BAC558447DA0D92095C7B6FA" />
+    
+    <!-- Canonical URL: 确保指向主站，而不是GitHub Pages -->
+    <link rel="canonical" href="https://jenyia.com/chatgpt-api-chinese" /> 
+
+    <!-- Performance Optimization: Preconnect to critical domains -->
+    <link rel="preconnect" href="https://jenyia.com">
+    <link rel="dns-prefetch" href="https://jenyia.com">
+    <link rel="preconnect" href="https://api.jenyia.com"> <!-- If API calls are made from the page -->
+    <link rel="dns-prefetch" href="https://api.jenyia.com">
+
+    <!-- Inline Critical CSS for faster FCP (First Contentful Paint) -->
+    <style>
+        /* Modern Tech Style: Color Palette */
+        :root {
+            --primary-color: #4A00E0; /* Deep Purple */
+            --secondary-color: #8E2DE2; /* Lighter Purple */
+            --text-color: #2c3e50; /* Dark Blue-Grey */
+            --bg-color: #f8f9fa; /* Very Light Grey */
+            --card-bg: #ffffff;
+            --accent-color: #e74c3c; /* Red for highlights/warnings */
+            --code-bg: #2d2d2d; /* Dark background for code */
+            --code-text: #f8f8f2; /* Light text for code */
+            --border-color: #e0e0e0;
+        }
+        
+        /* Modern Tech Style: Typography & Base */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Modern Tech Style: Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden; /* For potential background effects */
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+        
+        .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+        
+        /* Modern Tech Style: CTA Button */
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: var(--primary-color);
+            padding: 14px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.15rem;
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            border: 2px solid transparent; /* For hover effect */
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            background-color: var(--primary-color);
+            color: white;
+            border-color: white;
+        }
+        
+        /* General Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 20px;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            color: var(--text-color);
+            margin-bottom: 0.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        /* Feature Cards */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .feature-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            font-size: 3.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+        
+        /* API Comparison Table */
+        .api-comparison {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 2.5rem;
+            margin: 4rem 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: separate; /* Use separate for rounded borders */
+            border-spacing: 0;
+            margin: 2rem 0;
+            border-radius: 10px;
+            overflow: hidden; /* Ensures rounded corners apply to table content */
+        }
+        
+        th, td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        th {
+            background-color: #f0f0f0;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .highlight {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+        
+        /* Code Block Style */
+        .code-block {
+            background-color: var(--code-bg);
+            color: var(--code-text);
+            padding: 1.8rem;
+            border-radius: 10px;
+            overflow-x: auto;
+            margin: 3rem 0;
+            font-family: 'Fira Code', 'Cascadia Code', 'Consolas', 'Monaco', monospace; /* Add popular coding fonts */
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .code-block pre {
+            margin: 0;
+        }
+        .code-block code {
+            color: var(--code-text);
+        }
+
+        /* List Styling */
+        ol {
+            list-style: decimal;
+            padding-left: 20px;
+            margin-bottom: 2rem;
+        }
+        ol li {
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        ol li strong {
+            color: var(--primary-color);
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: var(--secondary-color);
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #2c3e50; /* Darker footer */
+            color: white;
+            padding: 2.5rem 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        footer p {
+            margin: 0.5rem 0;
+            opacity: 0.8;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .features {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .container {
+                padding: 2rem 15px;
+            }
+
+            .feature-card {
+                padding: 2rem;
+            }
+
+            th, td {
+                padding: 0.8rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .cta-button {
+                padding: 10px 25px;
+                font-size: 1rem;
+            }
+            .features {
+                grid-template-columns: 1fr;
+            }
+            .feature-icon {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>GPT-5.1 API 中文版 | AI大模型API中转站 | 免费ChatGPT/Claude/Deepseek API</h1>
+            <p class="subtitle">2025年领先AI大模型API中转服务，提供GPT-5.1、ChatGPT、Claude、Deepseek等免费API接口，支持国内直连，高速稳定！</p>
+            <a href="https://jenyia.com" class="cta-button">免费注册领取API额度，即刻体验！</a>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section>
+            <h2>为何选择简易AI大模型API中转服务？</h2>
+            <p>简易AI提供<strong>专业AI大模型API中转服务</strong>，致力于解决国内开发者API访问难题。我们支持各类主流大模型API接口调用，包括最新的<strong>GPT-5.1 API、ChatGPT API、Claude API和Deepseek API</strong>等。无需科学上网，即可稳定、快速、低成本地使用顶级AI服务！</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>国内直连，极速响应</h3>
+                    <p>无需VPN，国内网络直接访问，平均延迟低于50ms，比官方API快3-5倍，确保您的应用流畅运行。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💸</div>
+                    <h3>成本优化，高性价比</h3>
+                    <p>提供比官方渠道更优惠的价格，最高可节省40%。按量计费，无最低消费，让您的AI开发预算更灵活。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>全模型覆盖，一站式接入</h3>
+                    <p>全面支持GPT-5.1、GPT-4o、Claude 3.5 Opus、Deepseek Coder等全系列热门AI大模型，一个API Key即可管理所有接口。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>数据安全，隐私保障</h3>
+                    <p>采用银行级加密技术，通过ISO27001信息安全认证，严格保护您的数据隐私和API密钥安全。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>快速上手，即开即用</h3>
+                    <p>注册即送免费测试额度，提供清晰的中文文档和示例代码，5分钟内即可完成API集成，轻松获取您的API Key。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍💻</div>
+                    <h3>专业中文技术支持</h3>
+                    <p>7×24小时专业中文技术支持团队，为您提供从集成到部署的全方位帮助，确保您的项目顺利进行。</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="api-comparison">
+            <h2>我们支持的顶级AI大模型API服务</h2>
+            <p>简易AI提供市面上最全面、最前沿的<strong>AI大模型API接口</strong>，助您轻松构建智能应用：</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>API服务</th>
+                        <th>支持模型</th>
+                        <th>核心特点</th>
+                        <th>推荐指数</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ChatGPT API (OpenAI)</strong></td>
+                        <td>GPT-3.5/4/4o/o1/o3/5.1全系列</td>
+                        <td>文本生成、图像理解、高级推理、多模态交互，引领AI前沿。</td>
+                        <td class="highlight">★★★★★</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Claude API (Anthropic)</strong></td>
+                        <td>Claude 3 Opus/Sonnet/Haiku系列</td>
+                        <td>擅长长文本理解与创作、复杂逻辑推理，安全性与可控性极佳。</td>
+                        <td class="highlight">★★★★☆</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Deepseek API (深度求索)</strong></td>
+                        <td>Deepseek Chat和Coder系列</td>
+                        <td>出色的代码生成与理解能力，中文处理优势明显，高性价比之选。</td>
+                        <td class="highlight">★★★★★</td>
+                    </tr>
+                    <tr>
+                        <td><strong>其他AI模型</strong></td>
+                        <td>文心一言、通义千问、Llama等</td>
+                        <td>持续集成更多国内外优质AI大模型，满足您多样化的开发需求。</td>
+                        <td class="highlight">★★★★☆</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section>
+            <h2>API调用示例 (Python)</h2>
+            <p>以下是一个使用Python调用我们API中转服务的示例，简单几行代码即可接入GPT-5.1 API：</p>
+            <div class="code-block">
+                <pre><code>
+# 简易AI API中转服务 Python 调用示例 (以 GPT-5.1 API 为例)
+import requests
+import json
+
+# 请替换为您的简易AI API Key
+API_KEY = "your_jenyia_api_key_here" 
+# 简易AI的API中转地址，兼容OpenAI标准接口
+API_URL = "https://api.jenyia.com/v1/chat/completions" 
+
+headers = {
+    "Authorization": f"Bearer {API_KEY}",
+    "Content-Type": "application/json"
+}
+
+data = {
+    "model": "gpt-5.1", # 您可以轻松切换到 gpt-4o, claude-3-opus-20240229, deepseek-chat 等模型
+    "messages": [
+        {"role": "system", "content": "你是一个专业的AI助手，擅长解答各种技术问题。"},
+        {"role": "user", "content": "请用简洁的语言解释GPT-5.1 API的核心优势是什么？"}
+    ],
+    "max_tokens": 500,
+    "temperature": 0.7
+}
+
+try:
+    response = requests.post(API_URL, headers=headers, data=json.dumps(data))
+    response.raise_for_status() # 检查HTTP请求是否成功
+    print(json.dumps(response.json(), indent=2, ensure_ascii=False))
+except requests.exceptions.RequestException as e:
+    print(f"API请求失败: {e}")
+    if response:
+        print(f"错误详情: {response.text}")
+                </code></pre>
+            </div>
+        </section>
+        
+        <section>
+            <h2>如何开始使用我们的AI大模型API中转服务</h2>
+            <ol>
+                <li><strong>第一步：免费注册</strong><br>访问<a href="https://jenyia.com/register" target="_blank" rel="noopener noreferrer">简易AI官网</a>，完成快速注册，即刻获得免费测试额度。</li>
+                <li><strong>第二步：获取API密钥</strong><br>登录用户控制台，一键生成您的专属API Key。</li>
+                <li><strong>第三步：选择并配置模型</strong><br>根据您的需求，选择ChatGPT、Claude、Deepseek等任意AI大模型。</li>
+                <li><strong>第四步：集成到您的应用</strong><br>参照我们详尽的中文API文档，将API请求地址替换为简易AI的中转地址，即可开始集成。</li>
+                <li><strong>第五步：开始调用</strong><br>使用免费额度或充值后，即可畅享稳定、高速的AI大模型API服务！</li>
+            </ol>
+            <p class="highlight">立即访问<a href="https://jenyia.com" target="_blank" rel="noopener noreferrer">https://jenyia.com</a>，免费注册并获取您的API密钥，开启您的AI开发新时代！</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>© 2025 简易AI API中转站 - 领先的GPT-5.1 API、ChatGPT API、Claude API、Deepseek API服务提供商</p>
+        <p>最后更新时间: <span id="update-time"></span></p>
+        <p>联系我们: support@jenyia.com</p>
+    </footer>
+
+    <!-- Non-blocking JavaScript at the end of body -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Update the last modified time dynamically
+            const updateTimeElement = document.getElementById('update-time');
+            if (updateTimeElement) {
+                // Using a fixed date for consistency as per original, but could be dynamic
+                // For a truly dynamic 'last updated', you'd need server-side logic or Git info.
+                // Here, I'll just format the original date for consistency with the new style.
+                updateTimeElement.textContent = '2025年11月14日'; // Updated to current thought date
+                // Or to get the actual page last modified date (less reliable for cached pages):
+                // updateTimeElement.textContent = new Date(document.lastModified).toLocaleDateString('zh-CN', {year: 'numeric', month: 'long', day: 'numeric'});
+            }
+        });
+    </script>
+</body>
+</html>
